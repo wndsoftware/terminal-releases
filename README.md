@@ -29,8 +29,7 @@ Download the latest installers directly from [GitHub Releases](https://github.co
 
 Every desktop installer is public. A license key is required to connect to a host:
 
-- **[WND Terminal Personal Free](https://wndsoftware.com/free):** Free forever for personal, non-commercial use on your own unmanaged PC, Mac, or Linux machine.
-- **[30-Day Team Trial](https://wndsoftware.com/try):** Evaluate WND Terminal on your own IBM Z, IBM i, or UNIX hosts.
+- **[Start a Free 30-Day Trial](https://wndsoftware.com/try-full-version):** Evaluate the full version of WND Terminal on your own IBM Z, IBM i, or UNIX hosts.
 - **[Commercial & Enterprise Pricing](https://wndsoftware.com/pricing):** Transparent pricing at $75/user/year with volume tiers, enterprise MDM/GPO management, and direct engineering support.
 
 ## Migrating from Legacy 3270 and 5250 Terminal Emulators
