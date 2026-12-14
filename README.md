@@ -30,7 +30,7 @@ Download the latest installers directly from [GitHub Releases](https://github.co
 Every desktop installer is public. A license key is required to connect to a host:
 
 - **[Start a Free 30-Day Trial](https://wndsoftware.com/try-full-version):** Evaluate the full version of WND Terminal on your own IBM Z, IBM i, or UNIX hosts.
-- **[Commercial & Enterprise Pricing](https://wndsoftware.com/pricing):** Transparent pricing at $75/user/year with volume tiers, enterprise MDM/GPO management, and direct engineering support.
+- **[Commercial & Enterprise Pricing](https://wndsoftware.com/pricing):** Transparent volume pricing starting at $62/user/year and dropping down to $10.75/user/year (100+ seats), with WND Quantum Relay included, enterprise MDM/GPO management, and direct engineering support.
 
 ## Migrating from Legacy 3270 and 5250 Terminal Emulators
 
@@ -49,7 +49,8 @@ WND Terminal imports existing session profiles, keyboard maps, color schemes, an
 
 ## Enterprise Security & Deployment
 
-- **Post-Quantum TLS 1.3** and strict certificate trust controls.
+- **[Post-Quantum Encryption](https://wndsoftware.com/post-quantum)** (NIST FIPS 203 ML-KEM with zero z/OS or IBM i host changes or IPLs), [Cryptographic Fallback](https://wndsoftware.com/cryptographic-fallback), and [CSO Security Review Packet & SBOM](https://wndsoftware.com/security-review).
 - **Zero-repackage deployment:** Microsoft Intune, Group Policy (ADMX), Jamf, Kandji, Mosyle, and Linux `/etc/wnd-terminal/policy.json`.
 - **EHLLAPI and COM compatibility:** Drop-in DLL and COM support for existing PCOMM, Extra!, and Reflection automation scripts.
+- **Host & Protocol Guides:** [3270 Terminal Emulator](https://wndsoftware.com/3270-terminal-emulator) | [IBM i 5250 Emulator](https://wndsoftware.com/ibm-i) | [5250 Emulator for Windows](https://wndsoftware.com/5250-emulator-windows) | [What Is TN5250?](https://wndsoftware.com/what-is-tn5250) | [Best Terminal Emulation Software](https://wndsoftware.com/best-terminal-emulation-software)
 - **Documentation:** [Windows Install Guide](https://wndsoftware.com/docs/install-windows) | [Mac Install Guide](https://wndsoftware.com/docs/install-mac) | [Linux Install Guide](https://wndsoftware.com/docs/install-linux) | [All Docs](https://wndsoftware.com/docs/)
