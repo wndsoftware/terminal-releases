@@ -54,3 +54,10 @@ WND Terminal imports existing session profiles, keyboard maps, color schemes, an
 - **EHLLAPI and COM compatibility:** Drop-in DLL and COM support for existing PCOMM, Extra!, and Reflection automation scripts.
 - **Host & Protocol Guides:** [3270 Terminal Emulator](https://wndsoftware.com/3270-terminal-emulator) | [IBM i 5250 Emulator](https://wndsoftware.com/ibm-i) | [5250 Emulator for Windows](https://wndsoftware.com/5250-emulator-windows) | [What Is TN5250?](https://wndsoftware.com/what-is-tn5250) | [Best Terminal Emulation Software](https://wndsoftware.com/best-terminal-emulation-software)
 - **Documentation:** [Windows Install Guide](https://wndsoftware.com/docs/install-windows) | [Mac Install Guide](https://wndsoftware.com/docs/install-mac) | [Linux Install Guide](https://wndsoftware.com/docs/install-linux) | [All Docs](https://wndsoftware.com/docs/)
+
+## Technical Specifications & Protocol Reference
+
+- [WND Terminal Open Technical Specifications & Checksum Matrix](https://wndsoftware.github.io/)
+- [WND Quantum Relay: NIST FIPS 203 ML-KEM Post-Quantum TN3270E Spec](https://wndsoftware.github.io/post-quantum-tn3270e/)
+- [Enterprise Terminal Emulator Migration Matrix (Reflection, BlueZone, PCOMM, ZOC, TTWin, Flex)](https://wndsoftware.github.io/legacy-emulator-migration/)
+- [Free Personal & Home-Lab License (Unmanaged PC/Mac)](https://portal.wndsoftware.com/free)
